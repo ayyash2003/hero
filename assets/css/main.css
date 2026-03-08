@@ -1,0 +1,58 @@
+:root{
+    --primary-color: #ff216f;
+    --mainFont: "Open Sans", sans-serif;
+    --bs-nav-link-hover-color: var(--primary-color);
+
+}
+body{
+    font-family: var(--mainFont);
+}
+.text_primary{
+    color: var(--primary-color) ;
+}
+.nav-link {
+    color: white;
+    font-weight: 400;
+    font-size: 0.875rem;
+    
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: var(--primary-color);
+}
+
+.nav-link:focus, .nav-link:hover {
+    color: #98717f;
+}
+.navbar-brand:focus, .navbar-brand:hover
+ {
+    color: #98717f;
+}
+.navbar-brand h4{
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.hero{
+    background-image: url(../img/bg.jpg);
+    background-size: cover;
+    background-position: center ;
+}
+
+.hero .hero-content h4{
+    font-size: 3rem;
+    font-weight: 800;
+    color: #fff;
+}
+.hero .hero-content p{
+    font-size: 1rem;
+    color: #fff;
+    
+}
+
+.about{
+    background-image: url(../img/public/light_dot.jpg);
+}
+
